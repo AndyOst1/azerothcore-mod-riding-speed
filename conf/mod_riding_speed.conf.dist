@@ -1,0 +1,30 @@
+#
+# Copyright (C) 2016+ AzerothCore <www.azerothcore.org>
+#               2026 Robin Gustafsson <robin@rgson.se>
+# released under GNU AGPL v3 license:
+# https://github.com/azerothcore/azerothcore-wotlk/blob/master/LICENSE-AGPL3
+#
+
+[worldserver]
+
+########################################
+# Riding Speed module configuration
+########################################
+#
+#    RidingSpeed.Enable
+#        Description: Mount speed follows the riding skill, as in Cataclysm.
+#        Default:     1 - Enabled
+#                     0 - Disabled
+#
+
+RidingSpeed.Enable = 1
+
+#
+#    RidingSpeed.ScriptedMountsGrant310
+#        Description: Owning Invincible or Big Love Rocket (310% at riding skill
+#                     300) also makes the other flying mounts 310%.
+#        Default:     1 - Enabled
+#                     0 - Disabled
+#
+
+RidingSpeed.ScriptedMountsGrant310 = 1
