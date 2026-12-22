@@ -5,26 +5,18 @@ riding skill, as in Cataclysm, instead of depending on the mount.
 
 | Riding skill    | Ground | Flying                       |
 |-----------------|--------|------------------------------|
-| 75 (Apprentice) | 60%    | mount default                |
-| 150 (Journeyman)| 100%   | mount default                |
+| 75 (Apprentice) | 60%    | N/A                          |
+| 150 (Journeyman)| 100%   | N/A                          |
 | 225 (Expert)    | 100%   | 150%                         |
-| 300 (Artisan)   | 100%   | 280%, or 310% (see below)    |
+| 300 (Artisan)   | 100%   | 280% or 310% (see below)     |
 
 300-skill players fly at 310% on every mount if they own a 310% mount.
 
-No core changes, SQL or client patch.
-
 ## Installation
 
-<!-- TODO: replace <your-repo-url> once you have published the module -->
-```sh
-cd azerothcore-wotlk/modules
-git clone <your-repo-url> mod-riding-speed
-```
+Clone the repo into your `azerothcore-wotlk/modules` directory and rebuild the server.
 
-The folder must be named `mod-riding-speed`. Re-run CMake, rebuild, then copy
-`mod_riding_speed.conf.dist` to `mod_riding_speed.conf` in your `etc/modules`
-folder if you want to change the defaults.
+Copy `mod_riding_speed.conf.dist` to `mod_riding_speed.conf` in your `etc/modules` directory.
 
 ## Scope
 
